@@ -126,12 +126,12 @@
 			(outputdirectory "Gerbers/")
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "084e0a86-1410-42a5-8d49-d8fafc6c84e2")
 		(at 135.105 96.755)
-		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
-		(tags "resistor")
+		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor handsolder")
 		(property "Reference" "R1"
 			(at 2.695 -1.055 0)
 			(layer "F.SilkS")
@@ -144,7 +144,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 1.43 0)
+			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "4379076b-f072-4618-bcfc-b26c455fbc25")
 			(effects
@@ -194,8 +194,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.237258 -0.5225)
-			(end 0.237258 -0.5225)
+			(start -0.227064 -0.735)
+			(end 0.227064 -0.735)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -204,8 +204,8 @@
 			(uuid "db2351fd-fc4a-40c8-8bf4-50959ec2b7e1")
 		)
 		(fp_line
-			(start -0.237258 0.5225)
-			(end 0.237258 0.5225)
+			(start -0.227064 0.735)
+			(end 0.227064 0.735)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -214,8 +214,8 @@
 			(uuid "5b0257a4-7c02-4c49-b928-f3bc16497168")
 		)
 		(fp_rect
-			(start -1.48 -0.73)
-			(end 1.48 0.73)
+			(start -1.85 -0.95)
+			(end 1.85 0.95)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -225,8 +225,8 @@
 			(uuid "3c3eafa2-79dc-4848-b48d-f8bfa9d93b94")
 		)
 		(fp_rect
-			(start -0.8 -0.4125)
-			(end 0.8 0.4125)
+			(start -1 -0.625)
+			(end 1 0.625)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -241,29 +241,29 @@
 			(uuid "e34930ee-f5ef-474e-8244-14a78f435d3e")
 			(effects
 				(font
-					(size 0.4 0.4)
-					(thickness 0.06)
+					(size 0.5 0.5)
+					(thickness 0.08)
 				)
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.825 0)
-			(size 0.8 0.95)
+			(at -1 0)
+			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+			(roundrect_rratio 0.208333)
 			(net "/slice_template/ESTOP")
 			(uuid "8f020700-9ab4-466f-b245-8558a02dc18d")
 		)
 		(pad "2" smd roundrect
-			(at 0.825 0)
-			(size 0.8 0.95)
+			(at 1 0)
+			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.25)
+			(roundrect_rratio 0.208333)
 			(net "Net-(A1-D2)")
 			(uuid "c3c443e2-c106-41bf-916a-63b7a2a44acd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8144,7 +8144,7 @@
 	)
 	(segment
 		(start 131.905 96.755)
-		(end 134.28 96.755)
+		(end 134.105 96.755)
 		(width 0.25)
 		(layer "F.Cu")
 		(net "/slice_template/ESTOP")
@@ -8167,15 +8167,15 @@
 		(uuid "30a57015-4763-4260-8b9b-8128054e016e")
 	)
 	(segment
-		(start 135.93 96.755)
-		(end 139.6 100.425)
+		(start 136.105 96.755)
+		(end 139.6 100.25)
 		(width 0.25)
 		(layer "F.Cu")
 		(net "Net-(A1-D2)")
 		(uuid "6353e159-de7c-479d-abc7-8c3480cd3759")
 	)
 	(segment
-		(start 139.6 100.425)
+		(start 139.6 100.25)
 		(end 139.6 104.59)
 		(width 0.25)
 		(layer "F.Cu")
