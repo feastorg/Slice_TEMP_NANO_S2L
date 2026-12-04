@@ -7210,7 +7210,7 @@
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
@@ -7365,7 +7365,7 @@
 			)
 		)
 		(property "Value" "22u 10V X5R"
-			(at 132.08 104.134 0)
+			(at 125.47 107.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8073,12 +8073,12 @@
 			)
 		)
 		(property "Value" "22u 10V X5R"
-			(at 142.24 104.1336 0)
+			(at 136.77 107.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
@@ -8301,7 +8301,7 @@
 		(dnp no)
 		(uuid "e3782e5b-4fc4-4be7-aca2-72372ad458b1")
 		(property "Reference" "C1"
-			(at 97.79 104.1337 0)
+			(at 97.79 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8312,12 +8312,12 @@
 			)
 		)
 		(property "Value" "10u 25V X5R"
-			(at 97.79 101.5937 0)
+			(at 96.2 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
