@@ -7044,7 +7044,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
+		(property "Value" "100n 50V X7R"
 			(at 189.992 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8997,7 +8997,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 50V X7R"
 			(at 158.75 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
