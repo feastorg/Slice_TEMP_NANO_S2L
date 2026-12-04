@@ -7045,14 +7045,13 @@
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 189.992 48.26 0)
+			(at 185.42 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -7527,23 +7526,25 @@
 		(dnp no)
 		(uuid "5ccc19f9-5973-4c59-b7b0-807c4913baf4")
 		(property "Reference" "D1"
-			(at 166.116 137.16 0)
+			(at 175.26 140.462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "WS2812B-4020"
-			(at 164.084 139.954 0)
+			(at 175.26 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "KMLib_IC_SMD:WS2812B-4020"
@@ -7888,12 +7889,12 @@
 			)
 		)
 		(property "Value" "4.7uH Isat>=1.4A"
-			(at 132.334 99.06 0)
+			(at 131.318 98.806 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 0.8 0.8)
 				)
 				(justify left)
 			)
@@ -8987,7 +8988,7 @@
 		(dnp no)
 		(uuid "dfd066c7-d364-47e5-b309-bc9b4ab7fd4a")
 		(property "Reference" "C7"
-			(at 158.75 129.54 0)
+			(at 157.734 125.222 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8998,12 +8999,12 @@
 			)
 		)
 		(property "Value" "100n 50V X7R"
-			(at 158.75 132.08 0)
+			(at 157.734 127.254 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
