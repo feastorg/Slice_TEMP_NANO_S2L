@@ -5915,7 +5915,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100n 50V X7R"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "bf5d71ff-03ed-4443-88aa-6b00d04aec39")
@@ -6325,7 +6325,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "22u 10V"
+		(property "Value" "22u 10V X5R"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "3f847039-bd56-47bd-a65e-252b66b3ab1f")
@@ -7252,7 +7252,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "22u 10V"
+		(property "Value" "22u 10V X5R"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "ba70ea17-46f0-4ad7-b71b-3c39aa62c516")
@@ -7457,7 +7457,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "10u 25V"
+		(property "Value" "10u 25V X5R"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "bc408c8b-501d-4c93-b8f6-49a973da6de8")
