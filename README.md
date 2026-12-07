@@ -1,18 +1,54 @@
-# Slice Template
+# Slice Template — Nano, Small, 2-Layer (TEMP_NANO_S2L)
 
-Template for creating BREAD slices. Features Arduino Nano, small dimensions (70x100mm), 2 layers.
+The starting point for a new Arduino Nano slice on the S board. It holds
+only the slice core: the bus socket, a 12 V to 5 V buck, the socketed Nano,
+the e-stop input, the bus links and the status LED. It is not meant to be
+made as it is: copy it and add the new slice's circuit.
 
-## Introduction
+**Board:** S, 70 × 100 mm · **MCU:** Arduino Nano, socketed ·
+**Generation:** G3 · details in [`slice.yaml`](slice.yaml)
 
-[Short introduction on the project.]
+**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/Slice_TEMP_NANO_S2L/)
 
-## Usage
+## Connections
 
-[Explain how to use the project. Include examples and screenshots if applicable.]
+None besides the bus socket (J1): a slice made from the template adds its
+own connectors.
 
-## Documentation
+## Nano pin map
 
-Please refer to the [docs](/docs) for more info.
+The pins the template uses. Every other Nano pin is free and carries a net
+label on the schematic.
+
+| Pin | Net | Purpose |
+| --- | --- | --- |
+| D2 | ESTOP | E-stop input, LOW = stop (1 kΩ in series, 100 kΩ to GND) |
+| D3 | INT | bus INT, through JP3 |
+| D4 | SYNC | bus SYNC, through JP4 |
+| D5 | LED | status LED (WS2812B, D1) |
+| A4 | I2C_DAT | bus I2C SDA, through JP2 |
+| A5 | I2C_CLK | bus I2C SCL, through JP1 |
+
+JP1–JP4 (marked "JP: BUS" on the silkscreen) are solder jumpers, bridged
+as made. Cut one to free its Nano pin from the bus.
+
+## Status
+
+- Built: not yet built. The silkscreen title reads "BREAD Slice /
+  Template / SLC_TEMP / R4 11-2026".
+- Tested: none recorded.
+- Known issues: [#6](https://github.com/feastorg/Slice_TEMP_NANO_S2L/issues/6)
+  (the template fix pack).
+
+The earlier template design is kept in
+[`archive/hw_archive/nano-s2l-r1/`](archive/hw_archive/nano-s2l-r1/).
+
+## Use
+
+Firmware: none (`firmware/` holds only a placeholder). Firmware for a slice
+made from this template reads the e-stop (D2 on a Nano) with no internal
+pull-up, as [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
+requires of a G3 board.
 
 ---
 
