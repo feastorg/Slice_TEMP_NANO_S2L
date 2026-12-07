@@ -35,7 +35,7 @@ as made. Cut one to free its Nano pin from the bus.
 ## Status
 
 - Built: not yet built. The silkscreen title reads "BREAD Slice /
-  Template / SLC_TEMP / R4 11-2026".
+  Template / SLC_TEMP / G3 r1 12-2026".
 - Tested: none recorded.
 - Known issues: [#6](https://github.com/feastorg/Slice_TEMP_NANO_S2L/issues/6)
   (the template fix pack).
