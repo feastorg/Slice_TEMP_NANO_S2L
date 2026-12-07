@@ -35,7 +35,9 @@ jobs:
 
   # The board's 3D-printed case, from its format, core and slice.yaml. Fails if the case does not fit the board.
   build-case:
-    uses: feastorg/bread-infra/.github/workflows/build-case.yml@v1.8.0
+    uses: feastorg/bread-infra/.github/workflows/build-case.yml@test/case-heights-ci
+    with:
+      infra_ref: test/case-heights-ci
 
   # Publishing only makes sense for the canonical branch.
   gen-kibot-index:
