@@ -14,3 +14,7 @@ firmware to test.
    `pinMode(2, INPUT)` and no pull-up. With the e-stop line open or
    low it reads LOW, with 5 V on the line HIGH.
 4. Light D1 from D5.
+5. Take the 12 V off, join 1 kΩ from +12V to GND and plug USB into the Nano. +12V reads under
+   0.5 V: D3 blocks.
+6. Take the 1 kΩ off and leave USB in. Switch the 12 V on, with an oscilloscope on +5V: the peak stays
+   under 5.5 V.
