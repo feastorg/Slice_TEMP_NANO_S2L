@@ -23,4 +23,6 @@ The connectors, the pin map and the limits are in the
 Nothing: it is the starting point for a new slice. The board has the core, the
 Nano's socket and the bus socket, and free space.
 
-Build option B, not fitted: D2, C5 and C6 feed +12V to the Nano's own regulator.
+Build option B, not fitted: D2, C5 and C6 feed +12V to the Nano's own regulator,
+which then makes the +5V (about 100 mA at most). Leave out U1, L1 and C1-C4 with it:
+never fit both.
