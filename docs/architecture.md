@@ -1,51 +1,28 @@
 ---
 title: "Architecture Overview"
-description: "High-level architecture: electrical, firmware, and mechanical design notes."
+description: "How the Nano slice template is built: the slice core and what it adds."
 ---
 
-Overview of the electrical, firmware, and mechanical design of this Slice.
+The connectors, the pin map and the limits are in the
+[README](https://github.com/feastorg/Slice_TEMP_NANO_S2L#readme).
 
-## 🧠 Purpose
+## The slice core
 
-<!-- Briefly describe the function of the Slice -->
+- **Supply:** +12V from the bus to +5V through U1, an AP63205 buck. It feeds the
+  Nano through its 5V pin, and the status LED D1.
+- **Grounds:** the bus ground (GNDPWR) and the logic ground (GND) meet only at NT1,
+  beside the buck.
+- **E-stop:** the bus line reaches D2 through R1 (1 kΩ). R2 (100 kΩ) pulls D2 low,
+  so an open line reads stop. Nothing on the board acts on it by itself: the
+  sketch must, and so must any circuit you add that can move, heat or switch.
+- **Bus:** I2C (A4, A5), INT (D3) and SYNC (D4) go to the bus socket through the solder
+  jumpers JP1-JP4.
 
-This Slice is designed as a template for creating new Slice modules, with variants supporting different mechanical and electrical configurations. It is intended to standardize layout and encourage reuse.
+## What this board adds
 
-## 🔌 Interfaces
+Nothing: it is the starting point for a new slice. The board has the core, the
+Nano's socket and the bus socket, and free space.
 
-| Signal | Connector | Direction | Voltage | Notes |
-| ------ | --------- | --------- | ------- | ----- |
-| ...    | ...       | ...       | ...     | ...   |
-
-## 🪛 MCU Pin Mapping
-
-| MCU Pin | Function | Net | Notes |
-| ------- | -------- | --- | ----- |
-| ...     | ...      | ... | ...   |
-
-### DUMP
-
-- Supported MCU Dev Boards:
-  - Arduino Nano Original (ATMega328P)
-  - Arduino Nano Every (ATMega4809)
-  - STM32 Nucleo-32 series (e.g. L432KC, F303K8)
-  - Other Nano-format boards also supported:
-    - Any MCU board using the standard Arduino Nano pinout and 0.1" dual-row 15x2 header format
-    - Nano ESP32 and ESP32-S2 variants with Nano footprint (e.g. Nano ESP32 by Arduino, or 3rd party clones)
-    - RP2040 Nano-form boards (e.g. Nano RP2040 Connect, Seeed Studio RP2040 Nano)
-    - CH32V203 or CH32V003 Nano-format RISC-V dev boards
-
-## 🔋 Power Domains
-
-- Logic power: ...
-- High-current domain: ...
-
-## 🧩 Mechanical
-
-- Mounting pattern: ...
-- Dimensions: ...
-- Notes: ...
-
----
-
-<!-- Optional: Add block diagrams or images under docs/assets/ -->
+Build option B, not fitted: D2, C5 and C6 feed +12V to the Nano's own regulator,
+which then makes the +5V (about 100 mA at most). Leave out U1, L1 and C1-C4 with it:
+never fit both.
