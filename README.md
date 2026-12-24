@@ -29,13 +29,17 @@ label on the schematic.
 | A4 | I2C_DAT | bus I2C SDA, through JP2 |
 | A5 | I2C_CLK | bus I2C SCL, through JP1 |
 
-JP1–JP4 (marked "JP: BUS" on the silkscreen) are solder jumpers, bridged
+JP1–JP4, named on the silkscreen above "JP: BUS", are solder jumpers, bridged
 as made. Cut one to free its Nano pin from the bus.
 
 ## Status
 
 - Built: not yet built. The silkscreen title reads "BREAD Slice /
   Template / SLC_TEMP / G3 r1 12-2026".
+- Hand parts: A1 (Arduino A000005), D1, J1 (Sullins PPTC101LGBN-RC), R1 and R2.
+  R1 and R2 are on the front; soldering them by hand keeps JLC's parts on the back
+  only.
+- Not fitted: D2, C5 and C6.
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
   hand parts; a break-off tab sits partly in front of D1.
 - Tested: none recorded.
