@@ -8007,7 +8007,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uH Isat>=1.4A"
+		(property "Value" "4.7uH Isat>=3A"
 			(at 131.318 98.806 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8732,7 +8732,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17513"
+		(property "LCSC" "hand"
 			(at 214.63 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8855,7 +8855,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C149504"
+		(property "LCSC" "hand"
 			(at 212.09 55.88 0)
 			(hide yes)
 			(show_name no)
