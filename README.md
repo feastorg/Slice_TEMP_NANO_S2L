@@ -46,6 +46,12 @@ The earlier template design is kept in
 
 ## Use
 
+**Do not plug USB into a Slice that sits in an unpowered Loaf.** USB feeds the
+Nano's +5V. From there current runs back through the buck (L1, then U1's
+internal switch) onto the +12V bus, at about 4 V by calculation. Every Slice in
+the Loaf shares that bus, so one laptop port may try to power them all. Power
+the Loaf first, or take the Slice out.
+
 Firmware: none (`firmware/` holds only a placeholder). Firmware for a slice
 made from this template reads the e-stop (D2 on a Nano) with no internal
 pull-up, as [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
