@@ -45,12 +45,16 @@ jobs:
     uses: feastorg/bread-infra/.github/workflows/validate-board.yml@v1.21.27
 
   kibot:
-    uses: feastorg/bread-infra/.github/workflows/kibot-ci.yml@v1.21.27
+    uses: feastorg/bread-infra/.github/workflows/kibot-ci.yml@f58a176afc0060cadf55b430279fb4df9f650418
+    with:
+      infra_ref: f58a176afc0060cadf55b430279fb4df9f650418
 
   # The board's 3D-printed case, from its format, core and slice.yaml. Fails if the case does not fit the board:
   # remove this job, and build-case from ok's and deploy-pages' needs and with_case, for a board with no format.
   build-case:
-    uses: feastorg/bread-infra/.github/workflows/build-case.yml@v1.21.27
+    uses: feastorg/bread-infra/.github/workflows/build-case.yml@f58a176afc0060cadf55b430279fb4df9f650418
+    with:
+      infra_ref: f58a176afc0060cadf55b430279fb4df9f650418
 
   # The board's Pages site: its KiBot outputs, renders and case, and redirects to its pages on
   # feastorg.github.io, which publishes its docs. Only for the canonical branch.
